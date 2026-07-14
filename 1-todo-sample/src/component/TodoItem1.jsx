@@ -1,0 +1,20 @@
+function TodoItem1() {
+  let todoName = "Get milk";
+  let todoDate = "07.09.2026";
+
+  return (
+    <div className="container text-center">
+      <div className="row kg-row">
+        <div className="col-6">{todoName}</div>
+        <div className="col-4">{todoDate}</div>
+        <div className="col-2">
+          <button type="button" className="btn btn-danger kg-button">
+            Delete
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export default TodoItem1;

@@ -1,0 +1,24 @@
+
+.h1{
+    font-size: 2rem;
+    font-weight: 900;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+input{
+    width:100%;
+}
+
+.items-container{
+    width: 100%;
+    margin-top: 2rem;
+    text-align: left;
+}
+
+.kg-row{
+    margin:7px ;
+}
+
+
